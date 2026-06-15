@@ -279,35 +279,6 @@ Status: HAZARDOUS
 Alert: YES
 ```
 
----
-
-## Screenshots
-
-Add screenshots in the images folder and embed them here.
-
-### Dashboard
-
-```text
-images/dashboard.png
-```
-
-### AQI Trend Analysis
-
-```text
-images/aqi_chart.png
-```
-
-### Alert Monitoring
-
-```text
-images/alert_screen.png
-```
-
-### Simulation Output
-
-```text
-images/simulation_output.png
-```
 
 ---
 
