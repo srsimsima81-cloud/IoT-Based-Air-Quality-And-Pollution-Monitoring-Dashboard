@@ -1,0 +1,98 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.local
+.env.production
+
+# =========================
+# API Keys / Credentials
+# =========================
+secrets.py
+config.py
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.temp
+*.bak
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Generated Reports
+# =========================
+outputs/reports/*.pdf
+outputs/reports/*.txt
+
+# =========================
+# Large Data Files (Optional)
+# =========================
+*.zip
+*.rar
+
+# =========================
+# ThingSpeak / IoT Secrets
+# =========================
+arduino_code/secrets.h
+
+# =========================
+# Python Test Cache
+# =========================
+.pytest_cache/
+
+# =========================
+# Coverage Reports
+# =========================
+.coverage
+htmlcov/
+
+# =========================
+# Streamlit Cache
+# =========================
+.streamlit/cache/
+
+# =========================
+# Node Modules (if added later)
+# =========================
+node_modules/
